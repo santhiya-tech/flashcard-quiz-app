@@ -2,9 +2,16 @@
 
 A Flutter-based Flashcard Quiz Application that helps users create flashcards and test their knowledge through interactive multiple-choice questions.
 
-## App Screenshot
+## App Screenshots
 
+### Home Screen
 ![Flashcard Quiz App Home Screen](lib/screenshots/home-screen.png)
+
+### Add Flashcard Screen
+![Add Flashcard Screen](lib/screenshots/add-flashcard.png)
+
+### Quiz Result Screen
+![Quiz Result Screen](lib/screenshots/quiz-result.png)
 
 ## ✨ Features
 
